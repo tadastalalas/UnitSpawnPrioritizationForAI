@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Polski" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Priorytet pojawiania się jednostek dla SI" />
+		<string id="USPFA_KFopm9x" text="Główne ustawienia" />
+		<string id="USPFA_zZ2ig2Q" text="Włącz tę modyfikację" />
+		<string id="USPFA_EZ68PZ3" text="Włącz tę modyfikację. [Domyślnie: włączone]" />
+		<string id="USPFA_DthTVJb" text="Tryb priorytetu pojawiania się SI" />
+		<string id="USPFA_f4CLFSO" text="Domyślny: według kolejności w składzie oddziału | Wysoki poziom: najpierw pojawiają się żołnierze wysokiego poziomu | Niski poziom: najpierw pojawiają się żołnierze niskiego poziomu | Jednorodny: żołnierze pojawiają się według typu zamiast poziomu, aby zachować proporcje wojsk na polu bitwy. [Domyślnie w grze: Wysoki poziom]" />
+		<string id="USPFA_yxl9Utu" text="Domyślny" />
+		<string id="USPFA_XcjzJIH" text="Wysoki poziom" />
+		<string id="USPFA_NTDjEL1" text="Niski poziom" />
+		<string id="USPFA_2WfW2FR" text="Jednorodny" />
+		<string id="USPFA_OroyHj3" text="Ustawienia techniczne" />
+		<string id="USPFA_QNYQ2fi" text="Rejestrowanie do debugowania" />
+		<string id="USPFA_CZFjOnO" text="Rejestrowanie do debugowania (tylko w języku angielskim). [Domyślnie: wyłączone]" />
+	</strings>
+</base>

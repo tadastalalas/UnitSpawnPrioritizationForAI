@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Priorização de Surgimento de Unidades para IA" />
+		<string id="USPFA_KFopm9x" text="Configurações principais" />
+		<string id="USPFA_zZ2ig2Q" text="Ativar esta modificação" />
+		<string id="USPFA_EZ68PZ3" text="Ativar esta modificação. [Padrão: ativado]" />
+		<string id="USPFA_DthTVJb" text="Modo de priorização de surgimento da IA" />
+		<string id="USPFA_f4CLFSO" text="Padrão: com base na ordem da lista do grupo | Nível alto: tropas de nível alto surgem primeiro | Nível baixo: tropas de nível baixo surgem primeiro | Homogêneo: as tropas surgem com base no tipo de tropa em vez do nível, para manter a proporção de tropas no campo. [Padrão do jogo: Nível alto]" />
+		<string id="USPFA_yxl9Utu" text="Padrão" />
+		<string id="USPFA_XcjzJIH" text="Nível alto" />
+		<string id="USPFA_NTDjEL1" text="Nível baixo" />
+		<string id="USPFA_2WfW2FR" text="Homogêneo" />
+		<string id="USPFA_OroyHj3" text="Configurações técnicas" />
+		<string id="USPFA_QNYQ2fi" text="Registro para depuração" />
+		<string id="USPFA_CZFjOnO" text="Registro para depuração (somente em inglês). [Padrão: desabilitado]" />
+	</strings>
+</base>

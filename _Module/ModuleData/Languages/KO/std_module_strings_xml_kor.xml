@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="AI 유닛 출전 우선순위" />
+		<string id="USPFA_KFopm9x" text="주요 설정" />
+		<string id="USPFA_zZ2ig2Q" text="이 모드 활성화" />
+		<string id="USPFA_EZ68PZ3" text="이 모드를 활성화합니다. [기본값: 활성화]" />
+		<string id="USPFA_DthTVJb" text="AI 출전 우선순위 모드" />
+		<string id="USPFA_f4CLFSO" text="기본: 부대 명단 순서대로 | 높은 레벨: 높은 티어 병력이 먼저 출전 | 낮은 레벨: 낮은 티어 병력이 먼저 출전 | 균등: 전장의 병종 비율을 유지하기 위해 레벨 대신 병종에 따라 출전. [게임 기본값: 높은 레벨]" />
+		<string id="USPFA_yxl9Utu" text="기본" />
+		<string id="USPFA_XcjzJIH" text="높은 레벨" />
+		<string id="USPFA_NTDjEL1" text="낮은 레벨" />
+		<string id="USPFA_2WfW2FR" text="균등" />
+		<string id="USPFA_OroyHj3" text="기술 설정" />
+		<string id="USPFA_QNYQ2fi" text="디버깅을 위한 로깅" />
+		<string id="USPFA_CZFjOnO" text="디버깅을 위한 로깅(영어 전용). [기본값: 비활성화]" />
+	</strings>
+</base>

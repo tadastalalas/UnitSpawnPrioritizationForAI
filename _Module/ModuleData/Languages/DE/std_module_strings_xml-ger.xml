@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Deutsch" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Einheiten-Spawn-Priorisierung für die KI" />
+		<string id="USPFA_KFopm9x" text="Haupteinstellungen" />
+		<string id="USPFA_zZ2ig2Q" text="Diese Modifikation aktivieren" />
+		<string id="USPFA_EZ68PZ3" text="Diese Modifikation aktivieren. [Standard: aktiviert]" />
+		<string id="USPFA_DthTVJb" text="KI-Spawn-Priorisierungsmodus" />
+		<string id="USPFA_f4CLFSO" text="Standard: Nach der Reihenfolge der Truppenliste | Hohe Stufe: Truppen hoher Stufe erscheinen zuerst | Niedrige Stufe: Truppen niedriger Stufe erscheinen zuerst | Homogen: Truppen erscheinen nach Truppentyp statt nach Stufe, um das Truppenverhältnis auf dem Schlachtfeld zu erhalten. [Spielstandard: Hohe Stufe]" />
+		<string id="USPFA_yxl9Utu" text="Standard" />
+		<string id="USPFA_XcjzJIH" text="Hohe Stufe" />
+		<string id="USPFA_NTDjEL1" text="Niedrige Stufe" />
+		<string id="USPFA_2WfW2FR" text="Homogen" />
+		<string id="USPFA_OroyHj3" text="Technische Einstellungen" />
+		<string id="USPFA_QNYQ2fi" text="Protokollierung für Debugging" />
+		<string id="USPFA_CZFjOnO" text="Protokollierung für Debugging (nur Englisch). [Standard: deaktiviert]" />
+	</strings>
+</base>

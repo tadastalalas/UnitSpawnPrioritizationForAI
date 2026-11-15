@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Yapay Zekâ İçin Birlik Çıkış Önceliği" />
+		<string id="USPFA_KFopm9x" text="Ana ayarlar" />
+		<string id="USPFA_zZ2ig2Q" text="Bu modifikasyonu etkinleştir" />
+		<string id="USPFA_EZ68PZ3" text="Bu modifikasyonu etkinleştir. [Varsayılan: etkin]" />
+		<string id="USPFA_DthTVJb" text="Yapay zekâ çıkış önceliği modu" />
+		<string id="USPFA_f4CLFSO" text="Varsayılan: Parti listesi sırasına göre | Yüksek Seviye: Yüksek kademeli birlikler önce çıkar | Düşük Seviye: Düşük kademeli birlikler önce çıkar | Homojen: Sahadaki birlik oranını korumak için birlikler seviye yerine birlik türüne göre çıkar. [Oyun varsayılanı: Yüksek Seviye]" />
+		<string id="USPFA_yxl9Utu" text="Varsayılan" />
+		<string id="USPFA_XcjzJIH" text="Yüksek Seviye" />
+		<string id="USPFA_NTDjEL1" text="Düşük Seviye" />
+		<string id="USPFA_2WfW2FR" text="Homojen" />
+		<string id="USPFA_OroyHj3" text="Teknik ayarlar" />
+		<string id="USPFA_QNYQ2fi" text="Hata ayıklama için günlük kaydı" />
+		<string id="USPFA_CZFjOnO" text="Hata ayıklama için günlük kaydı (yalnızca İngilizce). [Varsayılan: devre dışı]" />
+	</strings>
+</base>

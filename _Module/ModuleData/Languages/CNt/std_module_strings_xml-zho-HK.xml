@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="AI 單位出場優先順序" />
+		<string id="USPFA_KFopm9x" text="主要設定" />
+		<string id="USPFA_zZ2ig2Q" text="啟用此模組" />
+		<string id="USPFA_EZ68PZ3" text="啟用此模組。[ 預設：啟用 ]" />
+		<string id="USPFA_DthTVJb" text="AI 出場優先順序模式" />
+		<string id="USPFA_f4CLFSO" text="預設：按部隊名冊順序 | 高等級：高階士兵優先出場 | 低等級：低階士兵優先出場 | 均衡：按兵種而非等級出場，以保持戰場上的兵種比例。[ 遊戲預設：高等級 ]" />
+		<string id="USPFA_yxl9Utu" text="預設" />
+		<string id="USPFA_XcjzJIH" text="高等級" />
+		<string id="USPFA_NTDjEL1" text="低等級" />
+		<string id="USPFA_2WfW2FR" text="均衡" />
+		<string id="USPFA_OroyHj3" text="技術設定" />
+		<string id="USPFA_QNYQ2fi" text="除錯日誌" />
+		<string id="USPFA_CZFjOnO" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
+	</strings>
+</base>

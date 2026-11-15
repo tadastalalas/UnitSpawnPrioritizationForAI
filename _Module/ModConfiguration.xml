@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Unit Spawn Prioritization For AI - configuration.
+
+  This file is ONLY used when Mod Configuration Menu (MCM) is NOT installed.
+  With MCM installed, use: Options -> Mod Options -> Unit Spawn Prioritization For AI.
+
+  EnableAISpawnPrioritization
+    true  - AI parties spawn their troops in the order chosen by AIMode. Default: true.
+    false - AI parties use the game's own order (High Level).
+
+  AIMode
+    Default     - based on party roster order.
+    HighLevel   - high tier troops spawn first (game default). Default: HighLevel.
+    LowLevel    - low tier troops spawn first.
+    Homogeneous - troops spawn by troop type instead of troop level, to keep the troop ratio on the field.
+
+  LoggingEnabled
+    true  - writes debug lines to Modules\UnitSpawnPrioritizationForAI\logs\ (English only).
+    false - only problems are written there. Default: false.
+
+  The file is read every time a campaign is started or loaded.
+  If this file is missing or broken, the mod recreates it with the default settings.
+-->
+<ModConfiguration>
+    <MainSettings>
+        <EnableAISpawnPrioritization>true</EnableAISpawnPrioritization>
+        <AIMode>HighLevel</AIMode>
+    </MainSettings>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

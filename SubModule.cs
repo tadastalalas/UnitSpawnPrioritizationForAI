@@ -1,26 +1,21 @@
-﻿using HarmonyLib;
-using TaleWorlds.CampaignSystem.Party;
-using TaleWorlds.CampaignSystem.Encounters;
-using TaleWorlds.CampaignSystem.MapEvents;
+using HarmonyLib;
 using TaleWorlds.Core;
 using TaleWorlds.MountAndBlade;
+using UnitSpawnPrioritizationForAI.Core;
 
+namespace UnitSpawnPrioritizationForAI;
 
-namespace UnitSpawnPrioritizationForAI
+public class SubModule : MBSubModuleBase
 {
-    public class SubModule : MBSubModuleBase
+    protected override void OnSubModuleLoad()
     {
-        private const string ModuleId = "UnitSpawnPrioritizationForAI";
-        private readonly Harmony _harmony = new Harmony(ModuleId);
+        base.OnSubModuleLoad();
+        new Harmony(ModInfo.HarmonyId).PatchAll(typeof(SubModule).Assembly);
+    }
 
-        protected override void OnSubModuleLoad()
-        {
-            base.OnSubModuleLoad();
-            _harmony.PatchAll();
-        }
-
-        protected override void OnSubModuleUnloaded() => base.OnSubModuleUnloaded();
-
-        protected override void OnBeforeInitialModuleScreenSetAsRoot() => base.OnBeforeInitialModuleScreenSetAsRoot();
+    protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
+    {
+        base.OnGameStart(game, gameStarterObject);
+        ModSettings.Reload();
     }
 }

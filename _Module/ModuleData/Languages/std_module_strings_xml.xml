@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Unit Spawn Prioritization For AI" />
+		<string id="USPFA_KFopm9x" text="Main Settings" />
+		<string id="USPFA_zZ2ig2Q" text="Enable This Modification" />
+		<string id="USPFA_EZ68PZ3" text="Enable this modification. [Default: true]" />
+		<string id="USPFA_DthTVJb" text="AI Spawn Prioritization Mode" />
+		<string id="USPFA_f4CLFSO" text="Default: Based on party roster order | High Level: High tier troops spawn first | Low Level: Low tier troops spawn first | Homogeneous: Troops are spawned based on troop type instead of troop level to preserve the troop ratio on the field. [Game default: High Level]" />
+		<string id="USPFA_yxl9Utu" text="Default" />
+		<string id="USPFA_XcjzJIH" text="High Level" />
+		<string id="USPFA_NTDjEL1" text="Low Level" />
+		<string id="USPFA_2WfW2FR" text="Homogeneous" />
+		<string id="USPFA_OroyHj3" text="Technical settings" />
+		<string id="USPFA_QNYQ2fi" text="Logging for debugging" />
+		<string id="USPFA_CZFjOnO" text="Logging for debugging (English only). [Default: disabled]" />
+	</strings>
+</base>

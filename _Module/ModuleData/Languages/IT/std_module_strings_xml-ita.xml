@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Italiano" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Priorità di schieramento delle unità per l'IA" />
+		<string id="USPFA_KFopm9x" text="Impostazioni principali" />
+		<string id="USPFA_zZ2ig2Q" text="Attiva questa modifica" />
+		<string id="USPFA_EZ68PZ3" text="Attiva questa modifica. [Predefinito: attivo]" />
+		<string id="USPFA_DthTVJb" text="Modalità di priorità di schieramento dell'IA" />
+		<string id="USPFA_f4CLFSO" text="Predefinito: in base all'ordine del ruolino del gruppo | Livello alto: le truppe di grado alto vengono schierate per prime | Livello basso: le truppe di grado basso vengono schierate per prime | Omogeneo: le truppe vengono schierate in base al tipo invece che al livello, per mantenere le proporzioni delle truppe sul campo. [Predefinito del gioco: Livello alto]" />
+		<string id="USPFA_yxl9Utu" text="Predefinito" />
+		<string id="USPFA_XcjzJIH" text="Livello alto" />
+		<string id="USPFA_NTDjEL1" text="Livello basso" />
+		<string id="USPFA_2WfW2FR" text="Omogeneo" />
+		<string id="USPFA_OroyHj3" text="Impostazioni tecniche" />
+		<string id="USPFA_QNYQ2fi" text="Registrazione per il debug" />
+		<string id="USPFA_CZFjOnO" text="Registrazione per il debug (solo in inglese). [Predefinito: disabilitato]" />
+	</strings>
+</base>

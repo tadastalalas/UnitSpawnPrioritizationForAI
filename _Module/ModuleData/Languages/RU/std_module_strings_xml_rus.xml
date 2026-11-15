@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Русский" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Приоритет появления отрядов для ИИ" />
+		<string id="USPFA_KFopm9x" text="Основные настройки" />
+		<string id="USPFA_zZ2ig2Q" text="Включить эту модификацию" />
+		<string id="USPFA_EZ68PZ3" text="Включить эту модификацию. [По умолчанию: включено]" />
+		<string id="USPFA_DthTVJb" text="Режим приоритета появления ИИ" />
+		<string id="USPFA_f4CLFSO" text="По умолчанию: по порядку в списке отряда | Высокий уровень: сначала появляются войска высокого уровня | Низкий уровень: сначала появляются войска низкого уровня | Однородный: войска появляются по типу, а не по уровню, чтобы сохранить соотношение войск на поле боя. [По умолчанию в игре: Высокий уровень]" />
+		<string id="USPFA_yxl9Utu" text="По умолчанию" />
+		<string id="USPFA_XcjzJIH" text="Высокий уровень" />
+		<string id="USPFA_NTDjEL1" text="Низкий уровень" />
+		<string id="USPFA_2WfW2FR" text="Однородный" />
+		<string id="USPFA_OroyHj3" text="Технические настройки" />
+		<string id="USPFA_QNYQ2fi" text="Логирование для отладки" />
+		<string id="USPFA_CZFjOnO" text="Логирование для отладки (только на английском). [По умолчанию: отключено]" />
+	</strings>
+</base>

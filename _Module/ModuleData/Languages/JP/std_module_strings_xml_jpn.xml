@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="AIのユニット出撃優先順位" />
+		<string id="USPFA_KFopm9x" text="メイン設定" />
+		<string id="USPFA_zZ2ig2Q" text="このMODを有効にする" />
+		<string id="USPFA_EZ68PZ3" text="このMODを有効にする。[デフォルト: 有効]" />
+		<string id="USPFA_DthTVJb" text="AIの出撃優先順位モード" />
+		<string id="USPFA_f4CLFSO" text="デフォルト: 部隊名簿の順番 | 高レベル: 高ティアの兵士が先に出撃 | 低レベル: 低ティアの兵士が先に出撃 | 均等: 戦場の兵種比率を保つため、レベルではなく兵種に基づいて出撃。[ゲームのデフォルト: 高レベル]" />
+		<string id="USPFA_yxl9Utu" text="デフォルト" />
+		<string id="USPFA_XcjzJIH" text="高レベル" />
+		<string id="USPFA_NTDjEL1" text="低レベル" />
+		<string id="USPFA_2WfW2FR" text="均等" />
+		<string id="USPFA_OroyHj3" text="技術設定" />
+		<string id="USPFA_QNYQ2fi" text="デバッグ用ログ" />
+		<string id="USPFA_CZFjOnO" text="デバッグ用ログ（英語のみ）。[デフォルト: 無効]" />
+	</strings>
+</base>

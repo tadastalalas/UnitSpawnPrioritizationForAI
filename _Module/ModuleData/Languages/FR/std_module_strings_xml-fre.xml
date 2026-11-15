@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Français" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Priorité d'apparition des unités pour l'IA" />
+		<string id="USPFA_KFopm9x" text="Paramètres principaux" />
+		<string id="USPFA_zZ2ig2Q" text="Activer cette modification" />
+		<string id="USPFA_EZ68PZ3" text="Activer cette modification. [Par défaut : activé]" />
+		<string id="USPFA_DthTVJb" text="Mode de priorité d'apparition de l'IA" />
+		<string id="USPFA_f4CLFSO" text="Par défaut : selon l'ordre de la liste du groupe | Niveau élevé : les troupes de rang élevé apparaissent en premier | Niveau bas : les troupes de rang bas apparaissent en premier | Homogène : les troupes apparaissent selon leur type plutôt que leur niveau, pour conserver la proportion des troupes sur le terrain. [Par défaut dans le jeu : Niveau élevé]" />
+		<string id="USPFA_yxl9Utu" text="Par défaut" />
+		<string id="USPFA_XcjzJIH" text="Niveau élevé" />
+		<string id="USPFA_NTDjEL1" text="Niveau bas" />
+		<string id="USPFA_2WfW2FR" text="Homogène" />
+		<string id="USPFA_OroyHj3" text="Paramètres techniques" />
+		<string id="USPFA_QNYQ2fi" text="Journalisation pour le débogage" />
+		<string id="USPFA_CZFjOnO" text="Journalisation pour le débogage (anglais uniquement). [Par défaut : désactivé]" />
+	</strings>
+</base>

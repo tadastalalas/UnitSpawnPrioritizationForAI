@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Español (LA)" />
+	</tags>
+	<strings>
+		<string id="USPFA_iWwvIzc" text="Prioridad de aparición de unidades para la IA" />
+		<string id="USPFA_KFopm9x" text="Configuraciones principales" />
+		<string id="USPFA_zZ2ig2Q" text="Activar esta modificación" />
+		<string id="USPFA_EZ68PZ3" text="Activar esta modificación. [Predeterminado: activado]" />
+		<string id="USPFA_DthTVJb" text="Modo de prioridad de aparición de la IA" />
+		<string id="USPFA_f4CLFSO" text="Predeterminado: según el orden de la lista del grupo | Nivel alto: las tropas de nivel alto aparecen primero | Nivel bajo: las tropas de nivel bajo aparecen primero | Homogéneo: las tropas aparecen según su tipo en lugar de su nivel, para mantener la proporción de tropas en el campo. [Predeterminado del juego: Nivel alto]" />
+		<string id="USPFA_yxl9Utu" text="Predeterminado" />
+		<string id="USPFA_XcjzJIH" text="Nivel alto" />
+		<string id="USPFA_NTDjEL1" text="Nivel bajo" />
+		<string id="USPFA_2WfW2FR" text="Homogéneo" />
+		<string id="USPFA_OroyHj3" text="Configuraciones técnicas" />
+		<string id="USPFA_QNYQ2fi" text="Registro para depuración" />
+		<string id="USPFA_CZFjOnO" text="Registro para depuración (solo en inglés). [Predeterminado: desactivado]" />
+	</strings>
+</base>
