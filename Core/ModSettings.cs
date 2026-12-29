@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -15,20 +13,18 @@ namespace UnitSpawnPrioritizationForAI.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
     // The xml stores a name; it is parsed once per Reload. In MCM mode it holds the default (fallback value).
     private static UnitSpawnPrioritizations _xmlAIMode = DefaultAIMode;
 
-    internal static bool EnableAISpawnPrioritization => _useMcm ? McmEnableAISpawnPrioritization() : _xml.MainSettings.EnableAISpawnPrioritization;
+    internal static bool EnableAISpawnPrioritization => _mcm != null ? _mcm.EnableAISpawnPrioritization() : _xml.MainSettings.EnableAISpawnPrioritization;
 
-    internal static UnitSpawnPrioritizations AIMode => _useMcm ? McmAIMode() : _xmlAIMode;
+    internal static UnitSpawnPrioritizations AIMode => _mcm != null ? _mcm.AIMode() ?? _xmlAIMode : _xmlAIMode;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static UnitSpawnPrioritizations DefaultAIMode => AIModeOption.All[AIModeOption.IndexOf(ModConfiguration.AIModeDefault)].Mode;
 
@@ -37,48 +33,23 @@ internal static class ModSettings
     // Called on every game start.
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
-                _useMcm = true;
+            if (mcm.HasSettings())
+                _mcm = mcm;
             else
                 UspfaLog.Warn("MCM is loaded but returned no settings for this mod. Using " + ModInfo.ConfigurationFileName + " instead.");
         }
 
-        if (!_useMcm)
+        if (_mcm == null)
             _xml = LoadFromFile();
 
         ParseXmlNames();
-        UspfaLog.Debug("Settings read from " + (_useMcm ? "MCM" : ModInfo.ConfigurationFileName) + ".");
+        UspfaLog.Debug("Settings read from " + (_mcm != null ? "MCM" : ModInfo.ConfigurationFileName) + ".");
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmEnableAISpawnPrioritization() => MCMSettings.Instance?.EnableAISpawnPrioritization ?? ModConfiguration.EnableAISpawnPrioritizationDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static UnitSpawnPrioritizations McmAIMode() => MCMSettings.Instance?.AIMode?.SelectedValue?.Mode ?? _xmlAIMode;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     // An unknown name falls back to the default in memory only; the file keeps what the player typed.
     private static void ParseXmlNames()

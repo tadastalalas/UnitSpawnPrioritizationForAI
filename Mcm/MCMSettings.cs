@@ -3,10 +3,11 @@ using MCM.Abstractions.Attributes.v2;
 using MCM.Abstractions.Base.Global;
 using MCM.Common;
 using UnitSpawnPrioritizationForAI.Core;
+using UnitSpawnPrioritizationForAI.Data;
 
-namespace UnitSpawnPrioritizationForAI.Data;
+namespace UnitSpawnPrioritizationForAI.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into UnitSpawnPrioritizationForAI.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {
     // Released Id: changing it resets every player's saved settings.
