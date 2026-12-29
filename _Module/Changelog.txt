@@ -1,3 +1,7 @@
+USPFA v1.5.7.1 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+
 USPFA v1.5.7.0 :
 
 - Updated for game version 1.5.7. Also supports 1.4.8 and 1.4.7.
